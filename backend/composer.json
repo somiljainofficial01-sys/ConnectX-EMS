@@ -1,0 +1,21 @@
+{
+  "name": "connectx-ems/backend",
+  "require": {
+    "php": ">=8.1",
+    "ext-pdo": "*",
+    "ext-json": "*",
+    "ext-mbstring": "*",
+    "ext-openssl": "*",
+    "phpmailer/phpmailer": "^6.9"
+  },
+  "autoload": {
+    "psr-4": {
+      "Core\\": "Core/",
+      "Modules\\": "Modules/"
+    },
+    "files": ["Core/helpers.php"]
+  },
+  "scripts": {
+    "serve": "php -S localhost:8000 -t public"
+  }
+}

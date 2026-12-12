@@ -1,0 +1,6 @@
+import{Sn as e}from"./lucide-react-CfEtS1Lj.js";var t=e(),n=({message:e=`Loading...`,className:n=``})=>(0,t.jsxs)(`div`,{className:`flex flex-col items-center justify-center gap-4 py-16 ${n}`,children:[(0,t.jsxs)(`div`,{className:`relative`,children:[(0,t.jsx)(`div`,{className:`absolute inset-0 rounded-full bg-primary/15 blur-xl animate-pulse`}),(0,t.jsx)(`img`,{src:`/logo.png`,alt:`ConnectX`,className:`relative h-12 w-12 animate-[loaderPulse_1.8s_ease-in-out_infinite]`})]}),(0,t.jsxs)(`div`,{className:`flex flex-col items-center gap-2.5`,children:[(0,t.jsx)(`div`,{className:`flex gap-1.5`,children:[0,1,2].map(e=>(0,t.jsx)(`div`,{className:`h-1.5 w-1.5 rounded-full bg-primary animate-bounce`,style:{animationDelay:`${e*.15}s`}},e))}),(0,t.jsx)(`p`,{className:`text-sm font-medium text-foreground-muted tracking-wide`,children:e})]}),(0,t.jsx)(`style`,{children:`
+        @keyframes loaderPulse {
+          0%, 100% { transform: scale(1); opacity: 0.85; }
+          50% { transform: scale(1.06); opacity: 1; }
+        }
+      `})]});export{n as t};

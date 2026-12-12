@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function() {
+        try {
+          var prefs = JSON.parse(localStorage.getItem("connectx_preferences"));
+          if (prefs) {
+            document.documentElement.setAttribute("data-theme", prefs.theme || "dark");
+            document.documentElement.setAttribute("data-font-size", prefs.fontSize || "medium");
+          } else {
+            document.documentElement.setAttribute("data-theme", "dark");
+            document.documentElement.setAttribute("data-font-size", "medium");
+          }
+        } catch(e) {
+          document.documentElement.setAttribute("data-theme", "dark");
+          document.documentElement.setAttribute("data-font-size", "medium");
+        }
+      })();
+    </script>
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ConnectX - Employee Management System</title>
+  </head>
+  <body>
+    <div id="root">
+      <div style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#111111;gap:16px;flex-direction:column">
+        <img src="/logo.png" alt="ConnectX" style="height:56px;opacity:.85;animation:epPulse 2s ease-in-out infinite" />
+        <div style="display:flex;gap:6px">
+          <span style="width:6px;height:6px;border-radius:50%;background:#f4c21c;animation:epBounce 1.2s ease-in-out infinite"></span>
+          <span style="width:6px;height:6px;border-radius:50%;background:#f4c21c;animation:epBounce 1.2s ease-in-out .15s infinite"></span>
+          <span style="width:6px;height:6px;border-radius:50%;background:#f4c21c;animation:epBounce 1.2s ease-in-out .3s infinite"></span>
+        </div>
+        <style>
+          @keyframes epPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+          @keyframes epBounce{0%,80%,100%{transform:translateY(0)}40%{transform:translateY(-8px)}}
+        </style>
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

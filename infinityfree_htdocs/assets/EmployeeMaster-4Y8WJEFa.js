@@ -1,0 +1,561 @@
+import{r as e}from"./rolldown-runtime-QTnfLwEv.js";import{$ as t,$t as n,B as r,Cn as i,Ct as a,Dt as o,E as s,Et as c,Gt as l,It as u,Jt as d,L as f,M as p,N as m,Pt as h,Sn as g,U as _,Ut as v,Vt as y,_t as b,c as x,cn as S,dn as C,et as w,h as T,i as ee,j as te,kt as ne,mt as re,n as E,nn as D,o as O,on as k,pt as ie,s as ae,u as A,xt as oe}from"./lucide-react-CfEtS1Lj.js";import{g as se}from"./index-DkcWswlb.js";import{t as ce}from"./InlineLoader-CmDsQm3z.js";import{t as j}from"./CustomSelect-pItE8GoH.js";import{a as le,i as ue,n as de,r as M}from"./settingsMock-DUEI7AmZ.js";import{a as N,c as P,i as F,n as I,o as L,r as R,s as z,t as B}from"./userManagementService-5UZ3jcCo.js";var V=g(),H=({title:e,value:t,icon:n})=>(0,V.jsxs)(`div`,{className:`
+card
+group
+relative
+flex
+items-center
+justify-between
+p-7
+min-h-[170px]
+transition-all
+duration-300
+hover:-translate-y-1
+hover:border-primary
+hover:shadow-primary
+`,children:[(0,V.jsxs)(`div`,{children:[(0,V.jsx)(`p`,{className:`text-base text-muted-foreground font-medium`,children:e}),(0,V.jsx)(`h2`,{className:`mt-3 text-4xl font-bold tracking-tight`,children:t})]}),(0,V.jsx)(`div`,{className:`
+flex
+h-16
+w-16
+items-center
+justify-center
+rounded-2xl
+bg-primary/10
+text-primary
+transition-all
+duration-300
+group-hover:scale-110
+group-hover:rotate-6
+`,children:(0,V.jsx)(n,{size:30,className:`
+transition-transform
+duration-300
+group-hover:scale-110
+`})})]}),fe=({stats:e})=>(0,V.jsx)(`section`,{className:`grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-4`,children:[{id:1,title:`Total Employees`,value:e.totalEmployees,icon:ee},{id:2,title:`Active Employees`,value:e.activeEmployees,icon:A},{id:3,title:`Inactive Employees`,value:e.inactiveEmployees,icon:ae},{id:4,title:`Departments`,value:e.totalDepartments,icon:k}].map(e=>(0,V.jsx)(H,{title:e.title,value:e.value,icon:e.icon},e.id))}),U=e(i(),1),W=({label:e,name:t,type:n=`text`,placeholder:r,value:i,onChange:a,required:o=!1,error:s})=>(0,V.jsxs)(`div`,{className:`flex flex-col gap-2`,children:[(0,V.jsxs)(`label`,{className:`text-sm font-medium text-gray-300`,children:[e,o&&(0,V.jsx)(`span`,{className:`ml-1 text-red-500`,children:`*`})]}),(0,V.jsx)(`input`,{type:n,name:t,placeholder:r,value:i,onChange:a,required:o,className:`
+          w-full
+          rounded-xl
+          border
+          border-[var(--color-border)]
+          bg-[var(--color-input)]
+          px-4
+          py-3
+          outline-none
+          transition-all
+          duration-300
+          focus:border-[var(--color-primary)]
+          focus:ring-2
+          focus:ring-[var(--color-primary)]/20
+          placeholder:text-gray-500
+        `}),s&&(0,V.jsx)(`p`,{className:`text-sm text-red-500`,children:s})]}),G=({label:e,options:t,value:n,onChange:r,required:i=!1,placeholder:a=`Select`,error:o})=>(0,V.jsx)(j,{label:e,placeholder:a,options:t,value:n,onValueChange:r,width:`w-full`,required:i,error:o}),pe=({formData:e,handleChange:t,setFormData:n,errors:r})=>(0,V.jsxs)(`div`,{className:`
+rounded-2xl
+border
+border-[var(--color-border)]
+bg-[var(--color-background-secondary)]
+p-7
+`,children:[(0,V.jsxs)(`div`,{className:`flex items-center gap-3 mb-6`,children:[(0,V.jsx)(`div`,{className:`
+w-11
+h-11
+rounded-xl
+bg-[rgba(244,194,28,.12)]
+flex
+items-center
+justify-center
+`,children:(0,V.jsx)(y,{size:22,className:`text-[var(--color-primary)]`})}),(0,V.jsxs)(`div`,{children:[(0,V.jsx)(`h3`,{className:`text-xl font-semibold`,children:`Personal Information`}),(0,V.jsx)(`p`,{className:`text-sm text-gray-400`,children:`Basic employee information`})]})]}),(0,V.jsxs)(`div`,{className:`grid grid-cols-1 md:grid-cols-2 gap-6`,children:[(0,V.jsx)(`div`,{className:`rounded-xl border border-[var(--color-border)] bg-[var(--color-input)] px-4 py-3 text-sm text-gray-400`,children:`Employee code is generated automatically when you save.`}),(0,V.jsx)(W,{label:`Full Name`,name:`name`,placeholder:`Enter Full Name`,value:e.name,onChange:t,required:!0,error:r.name}),(0,V.jsx)(W,{label:`Email`,type:`email`,name:`email`,placeholder:`example@email.com`,value:e.email,onChange:t,required:!0,error:r.email}),(0,V.jsx)(W,{label:`Phone Number`,name:`phone`,placeholder:`+91 9876543210`,value:e.phone,onChange:t,required:!0,error:r.phone}),(0,V.jsx)(G,{label:`Gender`,options:[`Select Gender`,`Male`,`Female`,`Other`],value:e.gender,onChange:e=>n(t=>({...t,gender:e})),required:!0,error:r.gender}),(0,V.jsx)(W,{label:`Date of Birth`,type:`date`,name:`dob`,value:e.dob,onChange:t})]}),(0,V.jsxs)(`div`,{className:`mt-6`,children:[(0,V.jsxs)(`label`,{className:`text-sm font-medium text-gray-300`,children:[`Address`,(0,V.jsx)(`span`,{className:`ml-1 text-red-500`,children:`*`})]}),(0,V.jsx)(`textarea`,{rows:4,name:`address`,value:e.address,onChange:t,required:!0,error:r.address,placeholder:`Enter complete address...`,className:`
+mt-2
+w-full
+rounded-xl
+border
+border-[var(--color-border)]
+bg-[var(--color-input)]
+px-4
+py-3
+outline-none
+resize-none
+transition-all
+duration-300
+focus:border-[var(--color-primary)]
+focus:ring-2
+focus:ring-[var(--color-primary)]/20
+placeholder:text-gray-500
+`,required:!0}),r.address&&(0,V.jsx)(`p`,{className:`mt-2 text-sm text-red-500`,children:r.address})]})]}),me=e=>String(e.status||`Active`).toLowerCase()===`active`,K=(e,t)=>se.get(`settings:${e}`,t).filter(me).map(e=>e.name).filter(Boolean),q=()=>K(`departments`,de),J=()=>K(`designations`,M),he=()=>K(`employmentTypes`,le),Y=()=>K(`employeeStatuses`,ue),ge=()=>[{label:`All Departments`,value:``},...q().map(e=>({label:e,value:e}))],_e=()=>[{label:`All Roles`,value:``},...J().map(e=>({label:e,value:e}))],ve=()=>[{label:`All Status`,value:``},...Y().map(e=>({label:e,value:e}))],ye=({formData:e,handleChange:t,setFormData:n,errors:r,setErrors:i})=>(0,V.jsxs)(`div`,{className:`
+      rounded-2xl
+      border
+      border-[var(--color-border)]
+      bg-[var(--color-background-secondary)]
+      p-7
+      `,children:[(0,V.jsxs)(`div`,{className:`mb-6 flex items-center gap-3`,children:[(0,V.jsx)(`div`,{className:`
+          flex
+          h-11
+          w-11
+          items-center
+          justify-center
+          rounded-xl
+          bg-[rgba(244,194,28,.12)]
+          `,children:(0,V.jsx)(S,{size:22,className:`text-[var(--color-primary)]`})}),(0,V.jsxs)(`div`,{children:[(0,V.jsx)(`h3`,{className:`text-xl font-semibold`,children:`Employment Information`}),(0,V.jsx)(`p`,{className:`text-sm text-gray-400`,children:`Employee organization details`})]})]}),(0,V.jsxs)(`div`,{className:`grid grid-cols-1 gap-6 md:grid-cols-2`,children:[(0,V.jsx)(G,{label:`Department`,options:q(),value:e.department,required:!0,error:r.department,onChange:e=>{n(t=>({...t,department:e})),i(e=>({...e,department:``}))}}),(0,V.jsx)(G,{label:`Designation`,options:J(),value:e.designation,onChange:e=>{n(t=>({...t,designation:e})),i(e=>({...e,designation:``}))},required:!0,error:r.designation}),(0,V.jsx)(W,{label:`Reporting Manager`,name:`manager`,placeholder:`Enter Reporting Manager`,value:e.manager,onChange:t}),(0,V.jsx)(W,{label:`Joining Date`,type:`date`,name:`joiningDate`,value:e.joiningDate,onChange:t,required:!0,error:r.joiningDate}),(0,V.jsx)(G,{label:`Employment Type`,options:he(),value:e.employmentType,required:!0,error:r.employmentType,onChange:e=>{n(t=>({...t,employmentType:e})),i(e=>({...e,employmentType:``}))}}),(0,V.jsx)(G,{label:`Work Location`,options:[`Head Office`,`Delhi`,`Remote`],value:e.location,onChange:e=>{n(t=>({...t,location:e})),i(e=>({...e,location:``}))},required:!0,error:r.location}),(0,V.jsx)(G,{label:`Employee Status`,options:Y(),value:e.status,onChange:e=>{n(t=>({...t,status:e})),i(e=>({...e,status:``}))}})]})]}),be=({formData:e,handleChange:t,setFormData:n,errors:r,setErrors:i,isEditMode:a})=>{let[u,d]=(0,U.useState)(!1),f=e.enableLogin!==!1,p=e=>{n(t=>({...t,enableLogin:e,role:t.role||`SALES_EXECUTIVE`,username:t.username||(t.email?t.email.split(`@`)[0]:``),password:t.password||(a?``:`ConnectX@123`)}))};return(0,V.jsxs)(`div`,{className:`rounded-2xl border border-[var(--color-border)] bg-[var(--color-background-secondary)] p-7 transition-all duration-200`,children:[(0,V.jsxs)(`div`,{className:`mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4`,children:[(0,V.jsxs)(`div`,{className:`flex items-center gap-3`,children:[(0,V.jsx)(`div`,{className:`flex h-11 w-11 items-center justify-center rounded-xl bg-[rgba(244,194,28,.12)]`,children:(0,V.jsx)(s,{size:22,className:`text-[var(--color-primary)]`})}),(0,V.jsxs)(`div`,{children:[(0,V.jsx)(`h3`,{className:`text-xl font-semibold`,children:`Portal Login & System Access`}),(0,V.jsx)(`p`,{className:`text-sm text-gray-400`,children:`Link directly to live user credentials for portal authorization`})]})]}),(0,V.jsxs)(`label`,{className:`flex items-center gap-3 cursor-pointer self-start md:self-auto select-none bg-black/20 px-4 py-2 rounded-xl border border-white/5`,children:[(0,V.jsx)(`input`,{type:`checkbox`,checked:f,onChange:e=>p(e.target.checked),className:`w-4 h-4 rounded text-amber-500 focus:ring-amber-400 bg-gray-800 border-gray-600`}),(0,V.jsxs)(`span`,{className:`text-sm font-medium text-white flex items-center gap-1.5`,children:[(0,V.jsx)(A,{size:16,className:`text-amber-400`}),`Enable Portal Login Account`]})]})]}),f?(0,V.jsxs)(`div`,{className:`space-y-6`,children:[(0,V.jsxs)(`div`,{className:`grid grid-cols-1 gap-6 md:grid-cols-2`,children:[(0,V.jsx)(G,{label:`System Authorization Role`,options:[`ADMIN`,`HR`,`ASM`,`SALES_EXECUTIVE`],value:e.role||`SALES_EXECUTIVE`,required:!0,onChange:e=>{n(t=>({...t,role:e})),i?.(e=>({...e,role:``}))},error:r?.role}),(0,V.jsx)(W,{label:`Portal Username`,name:`username`,placeholder:`e.g. rahul.sharma or rsharma`,value:e.username||``,onChange:t,required:!0,error:r?.username}),(0,V.jsxs)(`div`,{children:[(0,V.jsx)(`label`,{className:`block text-sm font-medium text-gray-300 mb-2`,children:a?`New Password (Leave empty to keep current)`:`Initial Password`}),(0,V.jsxs)(`div`,{className:`relative`,children:[(0,V.jsx)(`input`,{type:u?`text`:`password`,name:`password`,value:e.password??(a?``:`ConnectX@123`),onChange:t,placeholder:a?`Enter new password to change...`:`Initial portal password`,className:`w-full rounded-xl border border-[var(--color-border)] bg-[var(--color-input)] px-4 py-3 text-sm text-[var(--color-text)] outline-none focus:border-[var(--color-primary)] pr-11`}),(0,V.jsx)(`button`,{type:`button`,onClick:()=>d(!u),className:`absolute right-3.5 top-1/2 -translate-y-1/2 text-gray-400 hover:text-white`,tabIndex:-1,children:u?(0,V.jsx)(o,{size:18}):(0,V.jsx)(c,{size:18})})]}),(0,V.jsxs)(`p`,{className:`text-xs text-gray-400 mt-1.5 flex items-center gap-1`,children:[(0,V.jsx)(re,{size:13,className:`text-amber-400`}),a?`Type a new password to reset this employee's portal access.`:`Default: ConnectX@123 (Employee will be prompted or can use this to login).`]})]}),(0,V.jsx)(G,{label:`Portal Account Status`,options:[`Active`,`Inactive`],value:e.userStatus||e.status||`Active`,onChange:e=>{n(t=>({...t,userStatus:e}))}})]}),(0,V.jsxs)(`div`,{className:`flex items-center gap-2 p-3.5 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-300 text-xs`,children:[(0,V.jsx)(l,{size:16,className:`shrink-0`}),(0,V.jsxs)(`span`,{children:[`This employee is automatically synchronized with the live MySQL `,(0,V.jsx)(`strong`,{children:`users`}),` table. They can immediately log in as `,(0,V.jsx)(`strong`,{children:e.role||`SALES_EXECUTIVE`}),`.`]})]})]}):(0,V.jsx)(`div`,{className:`p-4 rounded-xl bg-gray-800/40 border border-gray-700/50 text-gray-400 text-sm`,children:`No portal login will be created for this employee. You can enable access anytime later from User Management or this edit dialog.`})]})},xe=({formData:e,handleChange:t,setFormData:n})=>(0,V.jsxs)(`div`,{className:`
+      rounded-2xl
+      border
+      border-[var(--color-border)]
+      bg-[var(--color-background-secondary)]
+      p-7
+      `,children:[(0,V.jsxs)(`div`,{className:`mb-6 flex items-center gap-3`,children:[(0,V.jsx)(`div`,{className:`
+          flex
+          h-11
+          w-11
+          items-center
+          justify-center
+          rounded-xl
+          bg-[rgba(244,194,28,.12)]
+          `,children:(0,V.jsx)(b,{size:22,className:`text-[var(--color-primary)]`})}),(0,V.jsxs)(`div`,{children:[(0,V.jsx)(`h3`,{className:`text-xl font-semibold`,children:`Salary Information`}),(0,V.jsx)(`p`,{className:`text-sm text-gray-400`,children:`Employee salary structure`})]})]}),(0,V.jsxs)(`div`,{className:`grid grid-cols-1 gap-6 md:grid-cols-2`,children:[(0,V.jsx)(W,{label:`Basic Salary`,type:`number`,name:`basicSalary`,placeholder:`50000`,value:e.basicSalary,onChange:t}),(0,V.jsx)(W,{label:`HRA`,type:`number`,name:`hra`,placeholder:`15000`,value:e.hra,onChange:t}),(0,V.jsx)(W,{label:`Allowance`,type:`number`,name:`allowance`,placeholder:`5000`,value:e.allowance,onChange:t}),(0,V.jsx)(W,{label:`Bonus`,type:`number`,name:`bonus`,placeholder:`10000`,value:e.bonus,onChange:t}),(0,V.jsx)(W,{label:`Gross Salary`,type:`number`,name:`grossSalary`,placeholder:`80000`,value:e.grossSalary,onChange:t}),(0,V.jsx)(W,{label:`Net Salary`,type:`number`,name:`netSalary`,placeholder:`65000`,value:e.netSalary,onChange:t})]})]}),Se=({formData:e,handleChange:t,setFormData:n})=>(0,V.jsxs)(`div`,{className:`
+      rounded-2xl
+      border
+      border-[var(--color-border)]
+      bg-[var(--color-background-secondary)]
+      p-7
+      `,children:[(0,V.jsxs)(`div`,{className:`mb-6 flex items-center gap-3`,children:[(0,V.jsx)(`div`,{className:`
+          flex
+          h-11
+          w-11
+          items-center
+          justify-center
+          rounded-xl
+          bg-[rgba(244,194,28,.12)]
+          `,children:(0,V.jsx)(ie,{size:22,className:`text-[var(--color-primary)]`})}),(0,V.jsxs)(`div`,{children:[(0,V.jsx)(`h3`,{className:`text-xl font-semibold`,children:`Bank Information`}),(0,V.jsx)(`p`,{className:`text-sm text-gray-400`,children:`Employee banking details`})]})]}),(0,V.jsxs)(`div`,{className:`grid grid-cols-1 gap-6 md:grid-cols-2`,children:[(0,V.jsx)(W,{label:`Bank Name`,name:`bankName`,value:e.bankName,onChange:t}),(0,V.jsx)(W,{label:`Account Number`,name:`accountNo`,value:e.accountNo,onChange:t}),(0,V.jsx)(W,{label:`IFSC Code`,name:`ifsc`,value:e.ifsc,onChange:t}),(0,V.jsx)(W,{label:`PAN Number`,placeholder:`ABCDE1234F`,name:`pan`,value:e.pan,onChange:t}),(0,V.jsx)(W,{label:`Aadhaar Number`,placeholder:`1234 5678 9012`,name:`aadhaar`,value:e.aadhaar,onChange:t}),(0,V.jsx)(W,{label:`UAN Number`,placeholder:`100123456789`,name:`uan`,value:e.uan,onChange:t})]})]}),X=({title:e,file:t,onFileChange:n})=>(0,V.jsxs)(`label`,{className:`
+      group
+      flex
+      cursor-pointer
+      flex-col
+      items-center
+      justify-center
+      rounded-2xl
+      border-2
+      border-dashed
+      border-[var(--color-border)]
+      bg-[var(--color-background)]
+      p-6
+      text-center
+      transition-all
+      duration-300
+      hover:border-[var(--color-primary)]
+      hover:bg-[rgba(244,194,28,.05)]
+      `,children:[(0,V.jsx)(h,{size:34,className:`
+        mb-4
+        text-[var(--color-primary)]
+        transition-transform
+        duration-300
+        group-hover:scale-110
+        `}),(0,V.jsx)(`h4`,{className:`font-semibold`,children:e}),(0,V.jsx)(`p`,{className:`mt-2 text-sm text-gray-400`,children:t?t.name:`Click to upload`}),(0,V.jsx)(`p`,{className:`mt-1 text-xs text-gray-500`,children:`PDF, JPG or PNG`}),(0,V.jsx)(`input`,{type:`file`,accept:`.pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png`,className:`hidden`,onChange:e=>n?.(e.target.files?.[0]||null)})]}),Ce=({documentFiles:e,onFileChange:t})=>(0,V.jsxs)(`div`,{className:`
+      rounded-2xl
+      border
+      border-[var(--color-border)]
+      bg-[var(--color-background-secondary)]
+      p-7
+      `,children:[(0,V.jsxs)(`div`,{className:`mb-6 flex items-center gap-3`,children:[(0,V.jsx)(`div`,{className:`
+          flex
+          h-11
+          w-11
+          items-center
+          justify-center
+          rounded-xl
+          bg-[rgba(244,194,28,.12)]
+          `,children:(0,V.jsx)(a,{size:22,className:`text-[var(--color-primary)]`})}),(0,V.jsxs)(`div`,{children:[(0,V.jsx)(`h3`,{className:`text-xl font-semibold`,children:`Documents`}),(0,V.jsx)(`p`,{className:`text-sm text-gray-400`,children:`Upload employee documents`})]})]}),(0,V.jsxs)(`div`,{className:`grid gap-6 md:grid-cols-2 xl:grid-cols-4`,children:[(0,V.jsx)(X,{title:`Resume`,file:e.Resume,onFileChange:e=>t(`Resume`,e)}),(0,V.jsx)(X,{title:`Offer Letter`,file:e[`Offer Letter`],onFileChange:e=>t(`Offer Letter`,e)}),(0,V.jsx)(X,{title:`PAN Card`,file:e[`PAN Card`],onFileChange:e=>t(`PAN Card`,e)}),(0,V.jsx)(X,{title:`Aadhaar Card`,file:e[`Aadhaar Card`],onFileChange:e=>t(`Aadhaar Card`,e)})]})]}),we=({onClose:e,onSave:t,onReset:n,isEditMode:r,isSaving:i})=>(0,V.jsxs)(`div`,{className:`
+      sticky
+      bottom-0
+      flex
+      items-center
+      justify-end
+      gap-4
+      border-t
+      border-[var(--color-border)]
+      bg-[var(--color-card)]
+      px-8
+      py-5
+      `,children:[(0,V.jsxs)(`button`,{onClick:e,disabled:i,className:`
+        flex
+        items-center
+        gap-2
+        rounded-xl
+        border
+        border-[var(--color-border)]
+        bg-[var(--color-secondary)]
+        px-5
+        py-3
+        transition-all
+        duration-300
+        hover:border-red-500
+        hover:text-red-400
+        cursor-pointer
+        `,children:[(0,V.jsx)(E,{size:18}),`Cancel`]}),!r&&(0,V.jsxs)(`button`,{className:`
+          flex
+          items-center
+          gap-2
+        rounded-xl
+        border
+        border-[var(--color-primary)]
+        px-5
+        py-3
+        text-[var(--color-primary)]
+        transition-all
+        duration-300
+        hover:bg-[rgba(244,194,28,.12)]
+        cursor-pointer
+        `,onClick:n,disabled:i,children:[(0,V.jsx)(m,{size:18}),`Reset`]}),(0,V.jsxs)(`button`,{className:`
+        flex
+        items-center
+        gap-2
+        rounded-xl
+        bg-[var(--color-primary)]
+        px-6
+        py-3
+        font-semibold
+        text-black
+        transition-all
+        duration-300
+        hover:scale-105
+        hover:shadow-[0_0_18px_rgba(244,194,28,.25)]
+        cursor-pointer
+        `,onClick:t,disabled:i,"aria-busy":i,children:[(0,V.jsx)(p,{size:18}),i?`Saving...`:`Save Employee`]})]}),Te=({onClose:e,addEmployee:t,isEditMode:n,updateEmployee:r,employee:i})=>{let[a,o]=(0,U.useState)({name:``,designation:``,department:``,role:``,email:``,phone:``,address:``,gender:``,dob:``,joiningDate:``,manager:``,employmentType:``,location:``,status:`Active`,bankName:``,accountNo:``,ifsc:``,pan:``,aadhaar:``,uan:``,grossSalary:``,basicSalary:``,hra:``,allowance:``,bonus:``,netSalary:``});(0,U.useEffect)(()=>{i?Promise.resolve().then(async()=>{let e=i.id||i.employeeId,t=null;try{t=await B.getUserByEmployeeId(e||i.email)}catch{}o({...i,enableLogin:t?t.status!==`Inactive`:!0,role:t?.role||i.role||`SALES_EXECUTIVE`,username:t?.username||(i.email?i.email.split(`@`)[0]:``),password:``,userStatus:t?.status||`Active`})}):o(e=>({...e,enableLogin:!0,role:`SALES_EXECUTIVE`,username:``,password:`ConnectX@123`,userStatus:`Active`}))},[i]);let[s,c]=(0,U.useState)({}),[l,u]=(0,U.useState)(!1),[d,f]=(0,U.useState)({}),p=(0,U.useRef)(null),m=e=>{let{name:t,value:n}=e.target,r=n;t===`phone`&&(r=n.replace(/\D/g,``).slice(0,10)),o(e=>({...e,[t]:r})),c(e=>({...e,[t]:``,form:``}))},h=()=>{let e={};return a.name.trim()||(e.name=`Full Name is required`),a.email.trim()?/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(a.email)||(e.email=`Please enter a valid email`):e.email=`Email is required`,a.phone.trim()?/^\d{10}$/.test(a.phone)||(e.phone=`Phone Number must be 10 digits`):e.phone=`Phone Number is required`,a.department||(e.department=`Department is required`),a.designation.trim()||(e.designation=`Designation is required`),a.joiningDate||(e.joiningDate=`Joining Date is required`),a.employmentType||(e.employmentType=`Employment Type is required`),a.location||(e.location=`Work Location is required`),a.gender||(e.gender=`Gender is required`),c(e),Object.keys(e).length===0};return(0,V.jsx)(`div`,{className:`
+      fixed
+      inset-0
+      z-50
+      flex
+      items-center
+      justify-center
+      bg-black/70
+      backdrop-blur-sm
+      p-6
+    `,children:(0,V.jsxs)(`div`,{className:`
+        relative
+        flex
+        h-[92vh]
+        w-full
+        max-w-6xl
+        flex-col
+        overflow-hidden
+        rounded-3xl
+        border
+        border-[var(--color-border)]
+        bg-[var(--color-card)]
+        shadow-2xl
+      `,children:[(0,V.jsxs)(`div`,{className:`
+          shrink-0
+          flex
+          items-center
+          justify-between
+          border-b
+          border-[var(--color-border)]
+          bg-[var(--color-card)]
+          px-8
+          py-6
+        `,children:[(0,V.jsxs)(`div`,{className:`flex items-center gap-4`,children:[(0,V.jsx)(`div`,{className:`
+              flex
+              h-14
+              w-14
+              items-center
+              justify-center
+              rounded-2xl
+              bg-[var(--color-primary)]
+              text-black
+            `,children:(0,V.jsx)(x,{size:28})}),(0,V.jsxs)(`div`,{children:[(0,V.jsxs)(`h2`,{className:`text-3xl font-bold`,children:[n?`Edit `:`Add `,(0,V.jsx)(`span`,{className:`text-[var(--color-primary)]`,children:`Employee`})]}),n?(0,V.jsx)(`p`,{className:`mt-1 text-sm text-gray-400`,children:`Update the employee profile in your organization.`}):(0,V.jsx)(`p`,{className:`mt-1 text-sm text-gray-400`,children:`Create a new employee profile for your organization.`})]})]}),(0,V.jsx)(`button`,{onClick:e,className:`
+            flex
+            h-11
+            w-11
+            cursor-pointer
+            items-center
+            justify-center
+            rounded-xl
+            bg-[var(--color-secondary)]
+            transition-all
+            duration-300
+            hover:bg-red-500
+            hover:text-white
+          `,children:(0,V.jsx)(E,{size:22})})]}),s.form&&(0,V.jsx)(`div`,{className:`shrink-0 border-b border-red-500/30 bg-red-500/10 px-8 py-3 text-sm text-red-300`,role:`alert`,children:s.form}),(0,V.jsxs)(`div`,{className:`
+          flex-1
+          overflow-y-auto
+          px-8
+          py-8
+          space-y-10
+        `,style:{scrollbarWidth:`thin`,scrollbarColor:`#F4C21C transparent`},children:[(0,V.jsx)(`div`,{ref:p}),(0,V.jsx)(pe,{formData:a,handleChange:m,setFormData:o,errors:s}),(0,V.jsx)(ye,{formData:a,handleChange:m,setFormData:o,errors:s,setErrors:c}),(0,V.jsx)(be,{formData:a,handleChange:m,setFormData:o,errors:s,setErrors:c,isEditMode:n}),(0,V.jsx)(xe,{formData:a,handleChange:m,setFormData:o}),(0,V.jsx)(Se,{formData:a,handleChange:m,setFormData:o}),(0,V.jsx)(Ce,{documentFiles:d,onFileChange:(e,t)=>f(n=>({...n,[e]:t}))})]}),(0,V.jsx)(`div`,{className:`
+          shrink-0
+          border-t
+          border-[var(--color-border)]
+          bg-[var(--color-card)]
+        `,children:(0,V.jsx)(we,{onClose:e,onSave:async()=>{if(!h()){c(e=>({...e,form:`Please complete the required fields before saving.`})),p.current?.scrollIntoView({behavior:`smooth`,block:`start`});return}try{u(!0);let i=n?await r(a):await t(a),o=i.id||i.employeeId||a.id;try{await B.syncEmployeeUser({employee_id:o,employee_code:i.employeeCode||i.code||a.employeeCode,name:a.name,email:a.email,designation:a.designation,role:a.role||`SALES_EXECUTIVE`,username:a.username||(a.email?a.email.split(`@`)[0]:``),password:a.password||``,status:a.userStatus||a.status||`Active`,enable_login:a.enableLogin!==!1})}catch(e){console.warn(`User credentials sync notice:`,e)}await Promise.all(Object.entries(d).filter(([,e])=>e).map(([e,t])=>P(i.id,e,t))),e()}catch(e){c({form:e.response?.data?.message||`Unable to save employee. Please try again.`}),p.current?.scrollIntoView({behavior:`smooth`,block:`start`})}finally{u(!1)}},onReset:()=>{o({name:``,email:``,phone:``,department:``,role:``,designation:``,address:``,gender:``,dob:``,joiningDate:``,manager:``,employmentType:``,location:``,status:`Active`,bankName:``,accountNo:``,ifsc:``,pan:``,aadhaar:``,uan:``,grossSalary:``,basicSalary:``,hra:``,allowance:``,bonus:``,netSalary:``,enableLogin:!0,username:``,password:`ConnectX@123`,role:`SALES_EXECUTIVE`,userStatus:`Active`,casualLeave:0,earnedLeave:0,sickLeave:0,documents:[{name:`PAN Card`,status:`Pending`},{name:`Aadhaar`,status:`Pending`},{name:`Resume`,status:`Pending`},{name:`Offer Letter`,status:`Pending`}]}),c({})},isEditMode:n,isSaving:l})})]})})},Ee=({search:e,setSearch:t})=>(0,V.jsxs)(`div`,{className:`relative w-full`,children:[(0,V.jsx)(te,{size:20,className:`absolute left-4 top-1/2 -translate-y-1/2 text-[var(--color-primary)]`}),(0,V.jsx)(`input`,{type:`text`,placeholder:`Search by Name, Employee ID or Email...`,value:e,onChange:e=>t(e.target.value),className:`input w-full rounded-xl py-3 pl-12 pr-4 outline-none`})]}),De=({department:e,setDepartment:t,role:n,setRole:r,status:i,setStatus:a,resetFilters:o})=>(0,V.jsxs)(`div`,{className:`flex flex-wrap items-center gap-3 `,children:[(0,V.jsxs)(`div`,{className:`relative`,children:[(0,V.jsx)(j,{placeholder:`Department`,options:ge(),value:e,onValueChange:t}),(0,V.jsx)(d,{size:18,className:`absolute right-4 top-1/2 -translate-y-1/2 text-[var(--color-primary)]`})]}),(0,V.jsxs)(`div`,{className:`relative`,children:[(0,V.jsx)(j,{placeholder:`Role`,options:_e(),value:n,onValueChange:r}),(0,V.jsx)(d,{size:18,className:`absolute right-4 top-1/2 -translate-y-1/2 text-[var(--color-primary)]`})]}),(0,V.jsxs)(`div`,{className:`relative`,children:[(0,V.jsx)(j,{placeholder:`All Status`,options:ve(),value:i,onValueChange:a}),(0,V.jsx)(d,{size:18,className:`absolute right-4 top-1/2 -translate-y-1/2 text-[var(--color-primary)]`})]}),(0,V.jsxs)(`button`,{className:`flex items-center gap-2 rounded-xl
+                           border border-[var(--color-border)]
+                           bg-[var(--color-secondary)]
+                           px-5 h-12
+                           transition-all duration-300
+                           hover:border-[var(--color-primary)]
+                           hover:text-[var(--color-primary)]`,onClick:()=>o(),children:[(0,V.jsx)(m,{size:16,className:`text-[var(--color-primary)]`}),(0,V.jsx)(`span`,{children:` Reset Filters`})]})]}),Oe=({employee:e,onView:t,onEdit:i,onDelete:a})=>(0,V.jsxs)(`div`,{className:`
+        card
+        group
+        relative
+        overflow-hidden
+        rounded-2xl
+        border-l-4
+        border-l-[var(--color-primary)]
+        p-6
+        transition-all
+        duration-300
+        hover:-translate-y-1
+        hover:border-[var(--color-primary)]
+       hover:shadow-[0_6px_20px_rgba(244,194,28,.08)]
+      `,children:[(0,V.jsxs)(`div`,{className:`flex items-start justify-between`,children:[(0,V.jsxs)(`div`,{className:`flex items-center gap-4`,children:[(0,V.jsx)(`div`,{className:`
+              flex
+              h-14
+              w-14
+              items-center
+              justify-center
+              rounded-full
+              bg-[var(--color-primary)]
+              text-xl
+              font-bold
+              text-black
+              shadow-[var(--shadow-primary)]
+            `,children:e.name.charAt(0)}),(0,V.jsxs)(`div`,{children:[(0,V.jsx)(`h3`,{className:`
+                text-lg
+                font-semibold
+                transition-colors
+                duration-300
+                group-hover:text-[var(--color-primary)]
+              `,children:e.name}),(0,V.jsx)(`span`,{className:`
+                mt-2
+                inline-block
+                rounded-full
+                bg-[var(--color-secondary)]
+                px-3
+                py-1
+                text-xs
+                font-medium
+                text-[var(--color-primary)]
+              `,children:e.code})]})]}),(0,V.jsxs)(`span`,{className:`inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-semibold whitespace-nowrap ${e.status===`Active`?`border-green-500/20 bg-green-500/10 text-green-400`:`border-red-500/20 bg-red-500/10 text-red-400`}`,children:[(0,V.jsx)(`span`,{className:`h-2 w-2 rounded-full ${e.status===`Active`?`bg-green-400`:`bg-red-400`}`}),e.status]})]}),(0,V.jsx)(`div`,{className:`
+          my-5
+          h-px
+          bg-gradient-to-r
+          from-transparent
+          via-[var(--color-primary)]
+          to-transparent
+          opacity-40
+        `}),(0,V.jsxs)(`div`,{className:`space-y-4 text-sm`,children:[(0,V.jsx)(`p`,{className:`font-semibold text-[var(--color-primary)]`,children:e.designation}),(0,V.jsxs)(`div`,{className:`flex items-center gap-3 text-[var(--color-foreground-muted)]`,children:[(0,V.jsx)(O,{size:16,className:`shrink-0 text-[var(--color-primary)]`}),(0,V.jsxs)(`span`,{children:[`Department : `,e.department]})]}),(0,V.jsxs)(`div`,{className:`flex items-center gap-3 text-[var(--color-foreground-muted)]`,children:[(0,V.jsx)(w,{size:16,className:`shrink-0 text-[var(--color-primary)]`}),(0,V.jsx)(`span`,{children:e.email})]}),(0,V.jsxs)(`div`,{className:`flex items-center gap-3 text-[var(--color-foreground-muted)]`,children:[(0,V.jsx)(r,{size:16,className:`shrink-0 text-[var(--color-primary)]`}),(0,V.jsx)(`span`,{children:e.phone})]}),(0,V.jsxs)(`div`,{className:`flex items-center gap-3 text-[var(--color-foreground-muted)]`,children:[(0,V.jsx)(n,{size:16,className:`shrink-0 text-[var(--color-primary)]`}),(0,V.jsx)(`span`,{children:e.joiningDate})]}),(0,V.jsxs)(`div`,{className:`flex items-center gap-3 text-[var(--color-foreground-muted)]`,children:[(0,V.jsx)(O,{size:16,className:`shrink-0 text-[var(--color-primary)]`}),(0,V.jsxs)(`span`,{children:[`Manager :`,(0,V.jsx)(`strong`,{className:`ml-1 text-foreground`,children:e.manager})]})]})]}),(0,V.jsx)(`div`,{className:`
+          my-5
+          h-px
+          bg-gradient-to-r
+          from-transparent
+          via-[var(--color-primary)]
+          to-transparent
+          opacity-40
+        `}),(0,V.jsxs)(`div`,{className:`mt-3`,children:[(0,V.jsxs)(`div`,{className:`mb-4 flex items-center gap-2 text-sm text-[var(--color-muted-foreground)]`,children:[(0,V.jsx)(n,{size:16,className:`text-[var(--color-primary)]`}),(0,V.jsxs)(`span`,{children:[`Joined on`,` `,(0,V.jsx)(`span`,{className:`font-medium text-white`,children:e.joiningDate})]})]}),(0,V.jsxs)(`div`,{className:`flex items-center justify-start gap-3`,children:[(0,V.jsx)(`button`,{onClick:t,className:`
+        flex items-center gap-2
+        rounded-xl
+        bg-[var(--color-secondary)]
+        px-4 py-2
+        text-sm
+        text-[var(--color-primary)]
+        transition-all duration-300
+        hover:bg-[var(--color-primary)]
+        hover:text-black
+      `,children:(0,V.jsx)(c,{size:16})}),(0,V.jsx)(`button`,{onClick:()=>i(e),className:`
+        flex items-center gap-2
+        rounded-xl
+        bg-[var(--color-secondary)]
+        px-4 py-2
+        text-sm
+        text-[var(--color-primary)]
+        transition-all duration-300
+        hover:bg-[var(--color-primary)]
+        hover:text-black
+      `,children:(0,V.jsx)(_,{size:16})}),(0,V.jsx)(`button`,{onClick:()=>a(e.id),className:`
+        flex items-center gap-2
+        rounded-xl
+        bg-[var(--color-secondary)]
+        px-4 py-2
+        text-sm
+        text-red-400
+        transition-all duration-300
+        hover:bg-red-500
+        hover:text-white
+      `,children:(0,V.jsx)(T,{size:16})})]})]})]}),ke=({employee:e,onClose:t})=>(0,V.jsxs)(`div`,{className:`relative overflow-hidden rounded-t-3xl border-b border-[var(--color-border)] bg-gradient-to-r from-[#1b1b1b] via-[#202020] to-[#1b1b1b] p-8`,children:[(0,V.jsx)(`div`,{className:`absolute -top-20 -right-20 h-52 w-52 rounded-full bg-[var(--color-primary)] opacity-10 blur-3xl`}),(0,V.jsxs)(`div`,{className:`relative flex items-start justify-between`,children:[(0,V.jsxs)(`div`,{className:`flex gap-5`,children:[(0,V.jsx)(`div`,{className:`flex h-20 w-20 items-center justify-center rounded-2xl bg-[var(--color-primary)] text-3xl font-bold text-black shadow-lg`,children:e.name.split(` `).map(e=>e[0]).join(``)}),(0,V.jsxs)(`div`,{children:[(0,V.jsxs)(`div`,{className:`flex items-center gap-3 flex-wrap`,children:[(0,V.jsx)(`h2`,{className:`text-3xl font-bold`,children:e.name}),(0,V.jsx)(`span`,{className:`rounded-full px-3 py-1 text-xs font-semibold
+                ${e.status===`Active`?`bg-green-500/20 text-green-400`:`bg-red-500/20 text-red-400`}`,children:e.status})]}),(0,V.jsx)(`p`,{className:`mt-2 text-lg text-[var(--color-primary)]`,children:e.designation}),(0,V.jsxs)(`div`,{className:`mt-3 flex flex-wrap gap-2`,children:[(0,V.jsx)(`span`,{className:`rounded-full bg-[var(--color-primary)]/10 px-3 py-1 text-sm text-[var(--color-primary)]`,children:e.code}),(0,V.jsx)(`span`,{className:`rounded-full bg-zinc-800 px-3 py-1 text-sm`,children:e.department}),(0,V.jsx)(`span`,{className:`rounded-full bg-zinc-800 px-3 py-1 text-sm`,children:e.employmentType})]})]})]}),(0,V.jsx)(`button`,{onClick:t,className:`rounded-xl p-2 transition hover:bg-zinc-800 hover:text-[var(--color-primary)] cursor-pointer`,children:(0,V.jsx)(E,{size:26})})]})]}),Z=({title:e})=>(0,V.jsxs)(`div`,{className:`mb-5 flex items-center gap-3`,children:[(0,V.jsx)(`div`,{className:`h-7 w-1 rounded-full bg-[var(--color-primary)]`}),(0,V.jsx)(`h3`,{className:`text-xl font-semibold text-foreground`,children:e})]}),Ae=({icon:e,label:t,value:n})=>(0,V.jsxs)(`div`,{className:`
+      group
+      rounded-2xl
+      border
+      border-[var(--color-border)]
+      bg-[var(--color-background-secondary)]
+      p-5
+      transition-all
+      duration-300
+      hover:border-[var(--color-primary)]
+      hover:shadow-[0_0_15px_rgba(244,194,28,.08)]
+      `,children:[(0,V.jsx)(`div`,{className:`
+        mb-4
+        flex
+        h-11
+        w-11
+        items-center
+        justify-center
+        rounded-xl
+        bg-[rgba(244,194,28,.12)]
+        transition
+        group-hover:scale-110
+        `,children:(0,V.jsx)(e,{size:20,className:`text-[var(--color-primary)]`})}),(0,V.jsx)(`p`,{className:`
+        text-xs
+        uppercase
+        tracking-wider
+        text-[var(--color-muted-foreground)]
+        `,children:t}),(0,V.jsx)(`p`,{className:`
+        mt-2
+        text-base
+        font-medium
+        text-foreground
+        break-words
+        `,children:n||`--`})]}),je=({items:e})=>(0,V.jsx)(`div`,{className:`grid gap-5 md:grid-cols-2 xl:grid-cols-3`,children:e.map((e,t)=>(0,V.jsx)(Ae,{icon:e.icon,label:e.label,value:e.value},t))}),Q=({employee:e})=>(0,V.jsxs)(`div`,{className:`mt-10`,children:[(0,V.jsx)(Z,{title:`Salary Information`}),(0,V.jsxs)(`div`,{className:`grid gap-6 lg:grid-cols-3`,children:[(0,V.jsx)(`div`,{className:`
+          lg:col-span-2
+          rounded-2xl
+          border
+          border-[var(--color-border)]
+          bg-[var(--color-background-secondary)]
+          p-6
+        `,children:(0,V.jsxs)(`div`,{className:`space-y-5`,children:[(0,V.jsx)($,{label:`Basic Salary`,value:e.basicSalary}),(0,V.jsx)($,{label:`HRA`,value:e.hra}),(0,V.jsx)($,{label:`Allowance`,value:e.allowance}),(0,V.jsx)($,{label:`Bonus`,value:e.bonus}),(0,V.jsx)(`div`,{className:`border-t border-[var(--color-border)] pt-5`,children:(0,V.jsx)($,{label:`Gross Salary`,value:e.grossSalary,highlight:!0})})]})}),(0,V.jsxs)(`div`,{className:`
+          rounded-2xl
+          border
+          border-[var(--color-primary)]
+          bg-gradient-to-br
+          from-[#1f1b0d]
+          to-[#111111]
+          p-6
+          flex
+          flex-col
+          items-center
+          justify-center
+          text-center
+          shadow-[0_0_18px_rgba(244,194,28,.12)]
+        `,children:[(0,V.jsx)(C,{size:36,className:`text-[var(--color-primary)]`}),(0,V.jsx)(`p`,{className:`mt-4 text-sm uppercase tracking-wider text-[var(--color-muted-foreground)]`,children:`Net Salary`}),(0,V.jsx)(`h2`,{className:`mt-2 text-4xl font-bold text-[var(--color-primary)]`,children:e.netSalary}),(0,V.jsx)(`p`,{className:`mt-2 text-sm text-[var(--color-muted-foreground)]`,children:`Monthly Take Home`})]})]})]}),$=({label:e,value:t,highlight:n})=>(0,V.jsxs)(`div`,{className:`flex items-center justify-between`,children:[(0,V.jsx)(`span`,{className:`${n?`font-semibold text-foreground`:`text-[var(--color-muted-foreground)]`}`,children:e}),(0,V.jsx)(`span`,{className:`${n?`font-bold text-[var(--color-primary)]`:`text-foreground`}`,children:t})]}),Me=({employee:e})=>{let t=[{title:`Casual Leave`,value:e.casualLeave,icon:D},{title:`Earned Leave`,value:e.earnedLeave,icon:S},{title:`Sick Leave`,value:e.sickLeave,icon:oe}];return(0,V.jsxs)(`div`,{className:`mt-10`,children:[(0,V.jsx)(Z,{title:`Leave Balance`}),(0,V.jsx)(`div`,{className:`grid gap-5 md:grid-cols-3`,children:t.map(e=>{let t=e.icon;return(0,V.jsxs)(`div`,{className:`
+                group
+                rounded-2xl
+                border
+                border-[var(--color-border)]
+                bg-[var(--color-background-secondary)]
+                p-6
+                transition-all
+                duration-300
+                hover:border-[var(--color-primary)]
+                hover:-translate-y-1
+              `,children:[(0,V.jsx)(`div`,{className:`
+                  mb-5
+                  flex
+                  h-12
+                  w-12
+                  items-center
+                  justify-center
+                  rounded-xl
+                  bg-[rgba(244,194,28,.12)]
+                `,children:(0,V.jsx)(t,{size:24,className:`text-[var(--color-primary)]`})}),(0,V.jsx)(`p`,{className:`text-sm text-[var(--color-muted-foreground)]`,children:e.title}),(0,V.jsx)(`h2`,{className:`mt-2 text-3xl font-bold text-foreground`,children:e.value}),(0,V.jsx)(`p`,{className:`mt-1 text-sm text-[var(--color-primary)]`,children:`Days Remaining`})]},e.title)})})]})},Ne=({employee:e})=>{let t=Array.isArray(e?.documents)?e.documents:[],n=async(t,n=!1)=>{if(t?.id)try{await L(e.id,t.id,n)}catch{window.alert(`Unable to open this document.`)}};return(0,V.jsxs)(`div`,{className:`mt-10`,children:[(0,V.jsx)(Z,{title:`Documents`}),(0,V.jsx)(`div`,{className:`
+        rounded-2xl
+        border
+        border-[var(--color-border)]
+        bg-[var(--color-background-secondary)]
+        overflow-hidden
+        `,children:t.length===0?(0,V.jsx)(`p`,{className:`px-6 py-8 text-center text-sm text-[var(--color-muted-foreground)]`,children:`No employee documents are available.`}):t.map((e,r)=>(0,V.jsxs)(`div`,{className:`
+            flex
+            items-center
+            justify-between
+            px-6
+            py-5
+            transition-all
+            hover:bg-[rgba(244,194,28,.05)]
+            ${r===t.length-1?``:`border-b border-[var(--color-border)]`}
+            `,children:[(0,V.jsxs)(`div`,{className:`flex items-center gap-4`,children:[(0,V.jsx)(`div`,{className:`
+                h-11
+                w-11
+                rounded-xl
+                bg-[rgba(244,194,28,.12)]
+                flex
+                items-center
+                justify-center
+                `,children:(0,V.jsx)(a,{size:20,className:`text-[var(--color-primary)]`})}),(0,V.jsxs)(`div`,{children:[(0,V.jsx)(`h4`,{className:`font-medium`,children:e.name}),(0,V.jsx)(`div`,{className:`mt-1`,children:e.status===`Uploaded`?(0,V.jsxs)(`span`,{className:`inline-flex items-center gap-1 rounded-full bg-green-500/15 px-3 py-1 text-xs text-green-400`,children:[(0,V.jsx)(v,{size:14}),`Uploaded`]}):(0,V.jsxs)(`span`,{className:`inline-flex items-center gap-1 rounded-full bg-yellow-500/15 px-3 py-1 text-xs text-yellow-400`,children:[(0,V.jsx)(u,{size:14}),`Pending`]})})]})]}),(0,V.jsxs)(`div`,{className:`flex items-center gap-3`,children:[(0,V.jsx)(`button`,{type:`button`,onClick:()=>void n(e),className:`
+                rounded-xl
+                p-2
+                transition
+                hover:bg-[rgba(244,194,28,.12)]
+                hover:text-[var(--color-primary)]
+                cursor-pointer
+                `,children:(0,V.jsx)(c,{size:19})}),(0,V.jsx)(`button`,{type:`button`,onClick:()=>void n(e,!0),className:`
+                rounded-xl
+                p-2
+                transition
+                hover:bg-[rgba(244,194,28,.12)]
+                hover:text-[var(--color-primary)]
+                cursor-pointer
+                `,children:(0,V.jsx)(ne,{size:19})})]})]},e.name))})]})},Pe=({onClose:e,onEdit:t,onDelete:n})=>(0,V.jsxs)(`div`,{className:`
+      mt-10
+      flex
+      flex-wrap
+      justify-end
+      gap-4
+      border-t
+      border-[var(--color-border)]
+      pt-6
+      `,children:[(0,V.jsxs)(`button`,{onClick:t,className:`
+        flex
+        items-center
+        gap-2
+        rounded-xl
+        bg-[var(--color-primary)]
+        px-5
+        py-3
+        font-medium
+        text-black
+        transition-all
+        duration-300
+        hover:scale-105
+        hover:bg-[var(--color-primary-hover)]
+        cursor-pointer
+        `,children:[(0,V.jsx)(_,{size:18}),`Edit Employee`]}),(0,V.jsxs)(`button`,{onClick:n,className:`
+        flex
+        items-center
+        gap-2
+        rounded-xl
+        border
+        border-red-500
+        px-5
+        py-3
+        text-red-500
+        transition-all
+        duration-300
+        hover:bg-red-500
+        hover:text-white
+        cursor-pointer
+        `,children:[(0,V.jsx)(T,{size:18}),`Delete`]}),(0,V.jsxs)(`button`,{onClick:e,className:`
+        flex
+        items-center
+        gap-2
+        rounded-xl
+        border
+        border-[var(--color-border)]
+        bg-[var(--color-secondary)]
+        px-5
+        py-3
+        transition-all
+        duration-300
+        hover:border-[var(--color-primary)]
+        hover:text-[var(--color-primary)]
+        cursor-pointer
+        `,children:[(0,V.jsx)(E,{size:18}),`Close`]})]}),Fe=({employee:e,onClose:i,onEdit:a,onDelete:o})=>e?(0,V.jsx)(`div`,{className:`
+      fixed
+      inset-0
+      z-50
+      flex
+      items-center
+      justify-center
+      bg-black/70
+      backdrop-blur-sm
+      p-6
+      `,children:(0,V.jsxs)(`div`,{className:`
+        max-h-[92vh]
+        w-full
+        max-w-6xl
+        overflow-y-auto
+        rounded-3xl
+        border
+        border-[var(--color-border)]
+        bg-[var(--color-background)]
+        shadow-2xl
+        `,style:{scrollbarWidth:`thin`,scrollbarColor:`#F4C21C transparent`},children:[(0,V.jsx)(ke,{employee:e,onClose:i}),(0,V.jsxs)(`div`,{className:`p-8`,children:[(0,V.jsx)(Z,{title:`Personal Information`}),(0,V.jsx)(je,{items:[{icon:w,label:`Email`,value:e.email},{icon:r,label:`Phone`,value:e.phone},{icon:n,label:`Date of Birth`,value:e.dob},{icon:t,label:`Address`,value:e.address},{icon:k,label:`Department`,value:e.department},{icon:O,label:`Reporting Manager`,value:e.manager}]}),(0,V.jsx)(Q,{employee:e}),(0,V.jsx)(Me,{employee:e}),(0,V.jsx)(Ne,{employee:e}),(0,V.jsx)(Pe,{onClose:i,onEdit:a,onDelete:o})]})]})}):null,Ie=({employees:e,onEdit:t,onDelete:n})=>{let[r,i]=(0,U.useState)(null),a=async(e,t)=>{try{t(await F(e.id))}catch{window.alert(`Unable to load employee details.`)}};return(0,V.jsxs)(V.Fragment,{children:[(0,V.jsx)(`div`,{className:`grid gap-6 mt-8 md:grid-cols-2 xl:grid-cols-3`,children:e.length>0?e.map(e=>(0,V.jsx)(Oe,{employee:e,onView:()=>void a(e,i),onEdit:e=>void a(e,t),onDelete:n},e.id)):(0,V.jsx)(`p`,{className:`text-center text-gray-400 py-10`,children:`No employees found.`})}),r&&(0,V.jsx)(Fe,{employee:r,onClose:()=>i(null),onEdit:()=>{t(r),i(null)},onDelete:async()=>{await n(r.id),i(null)}})]})},Le=()=>{let[e,t]=(0,U.useState)([]),[n,r]=(0,U.useState)(!0),[i,a]=(0,U.useState)(null),[o,s]=(0,U.useState)(``),[c,l]=(0,U.useState)(``),[u,d]=(0,U.useState)(``),[f,p]=(0,U.useState)(``),m=(0,U.useCallback)(async()=>{try{r(!0),t(await N()),a(null)}catch(e){a(e.response?.data?.message||`Unable to load employees.`)}finally{r(!1)}},[]);return(0,U.useEffect)(()=>{Promise.resolve().then(m)},[m]),{employeeList:e,loading:n,error:i,refresh:m,filteredEmployees:(0,U.useMemo)(()=>e.filter(e=>{let t=e.name.toLowerCase().includes(f.toLowerCase())||e.id.toLowerCase().includes(f.toLowerCase())||e.email.toLowerCase().includes(f.toLowerCase()),n=o===``||e.department===o,r=c===``||e.designation===c,i=u===``||e.status===u;return t&&n&&r&&i}),[e,f,o,c,u]),stats:{totalEmployees:e.length,activeEmployees:e.filter(e=>e.status===`Active`).length,inactiveEmployees:e.filter(e=>e.status===`Inactive`).length,totalDepartments:new Set(e.map(e=>e.department)).size},search:f,setSearch:p,department:o,setDepartment:s,role:c,setRole:l,status:u,resetFilters:()=>{p(``),s(``),l(``),d(``)},setStatus:d,addEmployee:async e=>{let n=await I(e);return t(e=>[n,...e]),n},editEmployee:async e=>{let n=await z(e);return t(e=>e.map(e=>e.id===n.id?n:e)),n},deleteEmployee:async e=>{window.confirm(`Deactivate this employee?`)&&(await R(e),t(t=>t.map(t=>t.id===e?{...t,status:`Inactive`}:t)))}}},Re=()=>{let[e,t]=(0,U.useState)(!1),[n,r]=(0,U.useState)(null),[i,a]=(0,U.useState)(!1),{filteredEmployees:o,stats:s,search:c,setSearch:l,department:u,setDepartment:d,role:p,setRole:m,status:h,setStatus:g,addEmployee:_,editEmployee:v,deleteEmployee:y,resetFilters:b,loading:x,error:S}=Le();return(0,V.jsxs)(V.Fragment,{children:[(0,V.jsxs)(`div`,{className:`mb-10 flex items-start justify-between`,children:[(0,V.jsx)(`div`,{children:(0,V.jsxs)(`p`,{className:`mt-2 text-lg text-foreground-muted`,children:[`Manage all`,` `,(0,V.jsx)(`span`,{className:`font-semibold text-primary`,children:`employees`}),` `,`in your organization.`]})}),(0,V.jsxs)(`button`,{className:`btn-primary flex items-center gap-2 px-5 py-3 font-medium cursor-pointer
+             hover:scale-105 hover:shadow-lg transition-all duration-300 font-semibold`,onClick:()=>{r(null),a(!1),t(!0)},children:[(0,V.jsx)(f,{size:18}),`Add Employee`]})]}),(0,V.jsx)(`div`,{className:`mt-8`,children:(0,V.jsx)(fe,{stats:s})}),(0,V.jsxs)(`div`,{className:`mt-8 rounded-2xl border border-[var(--color-border)] bg-[var(--color-card)] p-5`,children:[S&&(0,V.jsx)(`p`,{className:`mb-4 text-sm text-red-400`,children:S}),(0,V.jsxs)(`div`,{className:`space-y-5`,children:[(0,V.jsx)(Ee,{search:c,setSearch:l}),(0,V.jsx)(`div`,{className:`flex flex-wrap items-center gap-4`,children:(0,V.jsx)(De,{department:u,setDepartment:d,role:p,setRole:m,status:h,setStatus:g,resetFilters:b})})]}),x?(0,V.jsx)(ce,{message:`Loading employees...`}):(0,V.jsx)(Ie,{employees:o,onEdit:e=>{r(e),a(!0),t(!0)},onDelete:y})]}),e&&(0,V.jsx)(Te,{addEmployee:_,updateEmployee:v,employee:n,isEditMode:i,onClose:()=>t(!1)})]})};export{Re as default};

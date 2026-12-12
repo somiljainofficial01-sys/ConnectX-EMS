@@ -1,0 +1,33 @@
+<?php
+
+namespace Modules\Authentication\Support;
+
+class Request
+{
+    public static function all(): array
+    {
+        $body = file_get_contents('php://input');
+        $json = $body ? json_decode($body, true) : null;
+
+        return array_merge($_GET, $_POST, is_array($json) ? $json : []);
+    }
+
+    public static function input(string $key, mixed $default = null): mixed
+    {
+        $data = self::all();
+        return $data[$key] ?? $default;
+    }
+
+    public static function bearerToken(): ?string
+    {
+        $header = $_SERVER['HTTP_AUTHORIZATION'] ?? $_SERVER['REDIRECT_HTTP_AUTHORIZATION'] ?? '';
+        if (!$header && function_exists('apache_request_headers')) {
+            $headers = apache_request_headers();
+            $header = $headers['Authorization'] ?? $headers['authorization'] ?? '';
+        }
+        if (preg_match('/Bearer\s+(\S+)/i', $header, $matches)) {
+            return $matches[1];
+        }
+        return null;
+    }
+}
