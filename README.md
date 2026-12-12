@@ -131,10 +131,6 @@ npm run lint      # Run ESLint
 - Configure `ALLOWED_ORIGINS` to trusted frontend URLs for deployed environments.
 - Use HTTPS and production-safe database credentials outside local development.
 
-## Team
+## Project Lead
 
-- Gaurav - Team Lead; Authentication, Settings and Notifications
-- Harshit Goel - System Architecture, Dashboard and Profile Management
-- Sakshi Bansal - Employee Master and Sales Management
-- Nisha Bansal - Attendance Management and Reports
-- Niyati - Leave Management and Payroll Management
+- Somil Jain - Project Lead
